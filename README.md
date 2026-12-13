@@ -5,20 +5,28 @@ Projekat obuhvata analizu prodaje bicikala i ostale prateće opreme, za šta je 
 <img width="887" height="500" alt="Page3" src="https://github.com/user-attachments/assets/bd8d7fc7-56ca-4149-8df6-ee9e189a2f78" />
 
 CILJ PROJEKTA:
+
 Praćenje Profitabilnosti kompanije sa fokusom na prodaji robe Distributerima "ResellerSales", dok se isti model može primeniti i na Internet prodaju "InternetSales". 
+
 Zbog strukture same baze, fokus nije bio na prodaji tokom godina, već je radjena analiza prodaje u poslednjoj (2013. god.) i prethodnoj godini (2012. godina),YoY.
+
 Osnovno je bilo da prikažem koji su faktori uticali na Profit kompanije (rast/pad Prihoda  i Troškova), koji prozvodi i kategorije proizvoda generišu Profit i ostalo
 
 IZVOR PODATAKA:
+
 https://github.com/Srdjan-DataAnalyst/AW_Sales-Sql-PowerBI/blob/ed534c3c79a9bfee80894f4027d1ff8b3e3d6afd/AdventureWorksDW2017.bak
 U MS-SQL_SMS je prvo radjen detaljan pregled same baze podataka i formatiranje njenih pripadajućih tabela a zatim su kreirani VIEW-ovi koji su kasnije uvučeni u sam PBI izveštaj. 
+
 Proces je obuhvatio spajanje velikog broja tabela na osnovu zajedničkih parametara. Zatim je u PBI radjeno dodatno čišćenje, spajanje, formatiranje podataka u M jeziku.
 <img width="717" height="570" alt="View2" src="https://github.com/user-attachments/assets/7be23513-d98b-4ef1-a139-5ad79b171b72" />
 <img width="717" height="490" alt="View1" src="https://github.com/user-attachments/assets/8707b5b4-3858-42b8-aa90-63ca80da864b" />
 
 KLJUČNI POKAZATELJI (KPI) I DAX FORMULE:
+
 U izveštaju su prikazani ključni pokazatelji poslovanja ka distributerima: Sold Quantity, Revenue, Costs , Profit. 
+
 YoY Analizom sam poredio poslovanje u poslednjoj i prethodnoj godini, s tim što je za prethodnu godinu moralo da se radi dodatno podešavanje u M jeziku i DAXu kako bih prikazao prodaju samo za onaj period u kom smo imali prodaju u poslednjoj godini.
+
 Za svaki pokazatelj Sold Quantity, Revenue, Costs , Profit je radjena Measure za Curent Year (CY) i Previous Year (PY). Takodje radjene su obračuni za iste parametre po komadu prodatog proizvoda.
 
 Primeri:
