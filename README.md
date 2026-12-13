@@ -20,7 +20,9 @@ KLJUČNI POKAZATELJI (KPI) I DAX FORMULE:
 U izveštaju su prikazani ključni pokazatelji poslovanja ka distributerima: Sold Quantity, Revenue, Costs , Profit. 
 YoY Analizom sam poredio poslovanje u poslednjoj i prethodnoj godini, s tim što je za prethodnu godinu moralo da se radi dodatno podešavanje u M jeziku i DAXu kako bih prikazao prodaju samo za onaj period u kom smo imali prodaju u poslednjoj godini.
 Za svaki pokazatelj Sold Quantity, Revenue, Costs , Profit je radjena Measure za Curent Year (CY) i Previous Year (PY). Takodje radjene su obračuni za iste parametre po komadu prodatog proizvoda.
+
 Primeri:
+
 RevenueCY = CALCULATE(SUM(ResellerSales[SalesAmount]), YEAR(ResellerSales[OrderDate]) = 2013)
 
 RevenuePY = var MaxMonth1 = [MaxMonth] RETURN CALCULATE(SUM(ResellerSales[SalesAmount]), DimDate[MonthNumber] <= MaxMonth1 , YEAR(ResellerSales[OrderDate]) = 2012)
@@ -28,4 +30,8 @@ RevenuePY = var MaxMonth1 = [MaxMonth] RETURN CALCULATE(SUM(ResellerSales[SalesA
 PCRevenue_CY = [RevenueCY]/[Quantity_CY]
 
 PCRevenue_% = IFERROR(([PCRevenue_CY]/[PCRevenue_PY])-1,"")
+
+ZAKLJUČAK:
+
+
 
