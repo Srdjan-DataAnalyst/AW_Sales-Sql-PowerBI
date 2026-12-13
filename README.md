@@ -12,42 +12,9 @@ Osnovno je bilo da prikažem koji su faktori uticali na Profit kompanije (rast/p
 IZVOR PODATAKA:
 https://github.com/Srdjan-DataAnalyst/AW_Sales-Sql-PowerBI/blob/ed534c3c79a9bfee80894f4027d1ff8b3e3d6afd/AdventureWorksDW2017.bak
 U MS-SQL_SMS je prvo radjen detaljan pregled same baze podataka i formatiranje njenih pripadajućih tabela a zatim su kreirani VIEW-ovi koji su kasnije uvučeni u sam PBI izveštaj. 
-Proces je obuhvatio spajanje velikog broja tabela na osnovu zajedničkih parametara:
-Create View [dbo].[InternetSales] as
-SELECT
-   fis.ProductKey,
-   fis.CustomerKey,
-   fis.PromotionKey,
-   fis.SalesTerritoryKey,
-   fis.OrderQuantity,
-   fis.UnitPrice,
-   fis.ExtendedAmount,
-   fis.UnitPriceDiscountPct,
-   fis.DiscountAmount,
-   fis.ProductStandardCost,
-   fis.TotalProductCost,
-   fis.SalesAmount,
-   fis.OrderDate,
-   dp.EnglishProductName,
-   dp.ProductSubcategoryKey,
-   dc.FirstName + ' ' + dc.MiddleName + ' ' + dc.LastName as FullName,
-   dc.GeographyKey,
-   dpr.EnglishPromotionName,
-   dt.SalesTerritoryCountry,
-   dt.SalesTerritoryRegion,
-   dpsc.EnglishProductSubcategoryName,
-   dpsc.ProductCategoryKey,
-   dpcc.EnglishProductCategoryName,
-   dg.City
-FROM dbo.FactInternetSales as fis
-LEFT JOIN  dbo.DimProduct as dp on fis.ProductKey = dp.ProductKey
-LEFT JOIN  dbo.DimCustomer as dc on fis.CustomerKey = dc.CustomerKey
-LEFT JOIN  dbo.DimPromotion as dpr on fis.PromotionKey = dpr.PromotionKey
-LEFT JOIN  dbo.DimSalesTerritory as dt on fis.SalesTerritoryKey = dt.SalesTerritoryKey
-LEFT JOIN  dbo.DimProductSubCategory as dpsc on dp.ProductSubcategoryKey = dpsc.ProductSubcategoryKey
-LEFT JOIN  dbo.DimProductCategory as dpcc on dpsc.ProductCategoryKey = dpcc.ProductCategoryKey
-LEFT JOIN  dbo.DimGeography as dg on dc.GeographyKey = dg.GeographyKey;
-Zatim je u PBI radjeno dodatno čišćenje, spajanje, formatiranje podataka u M jeziku.
+Proces je obuhvatio spajanje velikog broja tabela na osnovu zajedničkih parametara. Zatim je u PBI radjeno dodatno čišćenje, spajanje, formatiranje podataka u M jeziku.
+<img width="717" height="570" alt="View2" src="https://github.com/user-attachments/assets/7be23513-d98b-4ef1-a139-5ad79b171b72" />
+
 
 KLJUČNI POKAZATELJI (KPI) I DAX FORMULE:
 
