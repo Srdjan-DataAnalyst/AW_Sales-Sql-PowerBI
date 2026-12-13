@@ -49,5 +49,5 @@ LEFT JOIN  dbo.DimProductCategory as dpcc on dpsc.ProductCategoryKey = dpcc.Prod
 LEFT JOIN  dbo.DimGeography as dg on dc.GeographyKey = dg.GeographyKey;
 Zatim je u PBI radjeno dodatno čišćenje, spajanje, formatiranje podataka u M jeziku.
 
-KLJUČNI POKAZATELJI (KPI) I DAX FORMULE
+KLJUČNI POKAZATELJI (KPI) I DAX FORMULE:
 
