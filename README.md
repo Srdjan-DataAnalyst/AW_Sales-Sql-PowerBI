@@ -41,5 +41,23 @@ PCRevenue_% = IFERROR(([PCRevenue_CY]/[PCRevenue_PY])-1,"")
 
 ZAKLJUČAK:
 
+Na osnovu podataka iz prve kartice može se zaključiti sledeće:
+
+Quantity - Rast prodatih količina u odnosu na prethodnu godinu za 45% u totalu, s tim što kategorija "Accessorises" prednjači sa rastom od 141% što je posledica pre svega ulistavanjem novih proizvoda u tekućoj godini i delistiranjem manje profitabilnih.
+
+Cost - troškovi su nešto manji od rasta količina  i u totalu iznose 39%
+
+Revenue - ne prati rast troškova i u totalu je u plusu od samo 32%, s tim što katgorija "Accessorises" ima snažan rast od 232%.
+
+Profit - kao rezultata manjih Prihoda od Troškova u tekućoj godini , Profit je negativan -4.282.380 USD , a pad u odnosu na prethodnu godinu je -2.569.366 USD.
+
+Najveći pad je na kategoriji "Bikes" podkategorija Touring Bikes. To je novoulistana kategorija sa jasnim ciljem da se privuku kupci sa nižim cenama od konkurencije.
+
+U drugoj Kartici izveštaja je prikazana detaljnija uporedna analiza Prihoda i Troškova (Total i po komadu), kao i Struktura Toškova (trošak proizvodnje, porezi, prevoz, popusti).
+
+Generani je zaključak da na većini robnih kategorija Prihodi sporije rastu od Troškova kada uporedimo ove dve godine.
+
+U poslednjoj kartici sam samo Append-ovao dva Query-a kako bismo samo videli ućešća dva tipa prodaje (ResellerSales i InternetSales)  u total prodaji kompanije.
+
 
 
