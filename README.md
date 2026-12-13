@@ -8,3 +8,4 @@ Praćenje Profitabilnosti kompanije sa fokusom na prodaji robe Distributerima "R
 Zbog strukture same baze, fokus nije bio na prodaji tokom godina, već je radjena analiza prodaje u poslednjoj (2013. god.) i prethodnoj godini (2012. godina),YoY.
 Osnovno je bilo da prikažem koji su faktori uticali na Profit kompanije (rast/pad Prihoda  i Troškova), koji prozvodi i kategorije proizvoda generišu Profit i ostalo
 IZVOR PODATAKA:
+https://github.com/Srdjan-DataAnalyst/AW_Sales-Sql-PowerBI/blob/ed534c3c79a9bfee80894f4027d1ff8b3e3d6afd/AdventureWorksDW2017.bak
