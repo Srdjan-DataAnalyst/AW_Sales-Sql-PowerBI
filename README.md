@@ -14,7 +14,7 @@ https://github.com/Srdjan-DataAnalyst/AW_Sales-Sql-PowerBI/blob/ed534c3c79a9bfee
 U MS-SQL_SMS je prvo radjen detaljan pregled same baze podataka i formatiranje njenih pripadajućih tabela a zatim su kreirani VIEW-ovi koji su kasnije uvučeni u sam PBI izveštaj. 
 Proces je obuhvatio spajanje velikog broja tabela na osnovu zajedničkih parametara. Zatim je u PBI radjeno dodatno čišćenje, spajanje, formatiranje podataka u M jeziku.
 <img width="717" height="570" alt="View2" src="https://github.com/user-attachments/assets/7be23513-d98b-4ef1-a139-5ad79b171b72" />
-
+<img width="717" height="490" alt="View1" src="https://github.com/user-attachments/assets/8707b5b4-3858-42b8-aa90-63ca80da864b" />
 
 KLJUČNI POKAZATELJI (KPI) I DAX FORMULE:
 
