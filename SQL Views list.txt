@@ -1,0 +1,82 @@
+Prvi View:
+
+Create View [dbo].[InternetSales] as
+SELECT
+   fis.ProductKey,
+   fis.CustomerKey,
+   fis.PromotionKey,
+   fis.SalesTerritoryKey,
+   fis.OrderQuantity,
+   fis.UnitPrice,
+   fis.ExtendedAmount,
+   fis.UnitPriceDiscountPct,
+   fis.DiscountAmount,
+   fis.ProductStandardCost,
+   fis.TotalProductCost,
+   fis.SalesAmount,
+   fis.OrderDate,
+   dp.EnglishProductName,
+   dp.ProductSubcategoryKey,
+   dc.FirstName + ' ' + dc.MiddleName + ' ' + dc.LastName as FullName,
+   dc.GeographyKey,
+   dpr.EnglishPromotionName,
+   dt.SalesTerritoryCountry,
+   dt.SalesTerritoryRegion,
+   dpsc.EnglishProductSubcategoryName,
+   dpsc.ProductCategoryKey,
+   dpcc.EnglishProductCategoryName,
+   dg.City
+FROM dbo.FactInternetSales as fis
+LEFT JOIN  dbo.DimProduct as dp on fis.ProductKey = dp.ProductKey
+LEFT JOIN  dbo.DimCustomer as dc on fis.CustomerKey = dc.CustomerKey
+LEFT JOIN  dbo.DimPromotion as dpr on fis.PromotionKey = dpr.PromotionKey
+LEFT JOIN  dbo.DimSalesTerritory as dt on fis.SalesTerritoryKey = dt.SalesTerritoryKey
+LEFT JOIN  dbo.DimProductSubCategory as dpsc on dp.ProductSubcategoryKey = dpsc.ProductSubcategoryKey
+LEFT JOIN  dbo.DimProductCategory as dpcc on dpsc.ProductCategoryKey = dpcc.ProductCategoryKey
+LEFT JOIN  dbo.DimGeography as dg on dc.GeographyKey = dg.GeographyKey;
+
+
+Drugi View:
+
+Create View dbo.ResellerSales as
+SELECT
+   frs.ProductKey,
+   frs.ResellerKey,
+   frs.EmployeeKey,
+   frs.PromotionKey,
+   frs.SalesTerritoryKey,
+   frs.OrderQuantity,
+   frs.UnitPrice,
+   frs.ExtendedAmount,
+   frs.UnitPriceDiscountPct,
+   frs.DiscountAmount,
+   frs.ProductStandardCost,
+   frs.TotalProductCost,
+   frs.SalesAmount,
+   frs.TaxAmt,
+   frs.Freight,
+   frs.CarrierTrackingNumber,
+   frs.CustomerPONumber,
+   frs.OrderDate,
+   dp.EnglishProductName,
+   dp.ProductSubcategoryKey,
+   dr.ResellerName,
+   dr.GeographyKey,
+   dr.BusinessType,
+   dpr.EnglishPromotionName,
+   dt.SalesTerritoryCountry,
+   dt.SalesTerritoryRegion,
+   dpsc.EnglishProductSubcategoryName,
+   dpsc.ProductCategoryKey,
+   dpcc.EnglishProductCategoryName,
+   dg.City
+FROM dbo.FactResellerSales as frs
+LEFT JOIN  dbo.DimProduct as dp on frs.ProductKey = dp.ProductKey 
+LEFT JOIN  dbo.DimReseller as dr on frs.ResellerKey = dr.ResellerKey
+LEFT JOIN  dbo.DimPromotion as dpr on frs.PromotionKey = dpr.PromotionKey
+LEFT JOIN  dbo.DimSalesTerritory as dt on frs.SalesTerritoryKey = dt.SalesTerritoryKey
+LEFT JOIN  dbo.DimProductSubCategory as dpsc on dp.ProductSubcategoryKey = dpsc.ProductSubcategoryKey
+LEFT JOIN  dbo.DimProductCategory as dpcc on dpsc.ProductCategoryKey = dpcc.ProductCategoryKey
+LEFT JOIN  dbo.DimGeography as dg on dr.GeographyKey = dg.GeographyKey;
+
+
