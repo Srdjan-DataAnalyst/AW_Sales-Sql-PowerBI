@@ -22,7 +22,10 @@ YoY Analizom sam poredio poslovanje u poslednjoj i prethodnoj godini, s tim što
 Za svaki pokazatelj Sold Quantity, Revenue, Costs , Profit je radjena Measure za Curent Year (CY) i Previous Year (PY). Takodje radjene su obračuni za iste parametre po komadu prodatog proizvoda.
 Primeri:
 RevenueCY = CALCULATE(SUM(ResellerSales[SalesAmount]), YEAR(ResellerSales[OrderDate]) = 2013)
+
 RevenuePY = var MaxMonth1 = [MaxMonth] RETURN CALCULATE(SUM(ResellerSales[SalesAmount]), DimDate[MonthNumber] <= MaxMonth1 , YEAR(ResellerSales[OrderDate]) = 2012)
+
 PCRevenue_CY = [RevenueCY]/[Quantity_CY]
+
 PCRevenue_% = IFERROR(([PCRevenue_CY]/[PCRevenue_PY])-1,"")
 
